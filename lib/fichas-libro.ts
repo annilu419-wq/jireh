@@ -365,4 +365,70 @@ export const FICHAS_LIBRO: Record<string, FichaLibro> = {
     ],
     paraQue: 'Para ver que la Biblia también celebra el amor y su compromiso.',
   },
+
+  // ── grupo 5: profetas mayores ──
+  isaias: {
+    trata: 'Mensajes de un profeta que denuncia la injusticia, anuncia consecuencias y promete consuelo y un futuro restaurado.',
+    encontraras: [
+      { texto: 'Un llamado a cambiar y practicar la justicia', cita: 'cap. 1-5' },
+      { texto: 'Isaías responde al llamado: «Heme aquí, envíame a mí»', cita: 'cap. 6' },
+      { texto: 'La promesa de un niño que traerá paz', cita: 'cap. 7-11' },
+      { texto: 'Mensajes a las naciones vecinas', cita: 'cap. 13-23' },
+      { texto: 'El rey Ezequías ante la amenaza', cita: 'cap. 36-39' },
+      { texto: '«Consolaos, consolaos, pueblo mío»', cita: 'cap. 40' },
+      { texto: 'El siervo que sufre por otros', cita: 'cap. 53' },
+      { texto: 'Cielos nuevos y tierra nueva', cita: 'cap. 65-66' },
+    ],
+    paraQue: 'Para reconocer palabras que después se citan mucho al hablar de Jesús.',
+  },
+  jeremias: {
+    trata: 'Un profeta que advierte durante años a un pueblo que no quiere oír, y que también anuncia esperanza.',
+    encontraras: [
+      { texto: 'Dios llama a Jeremías siendo joven', cita: 'cap. 1' },
+      { texto: 'Advertencias sobre la infidelidad y la injusticia', cita: 'cap. 2-17' },
+      { texto: 'La lección del alfarero', cita: 'cap. 18' },
+      { texto: 'La carta a los desterrados, con un futuro de esperanza', cita: 'cap. 29' },
+      { texto: 'La promesa de un nuevo pacto', cita: 'cap. 31' },
+      { texto: 'Jeremías es arrojado a una cisterna', cita: 'cap. 38' },
+      { texto: 'La caída de Jerusalén', cita: 'cap. 39 y 52' },
+    ],
+    paraQue: 'Para quien sigue haciendo lo correcto aunque nadie lo escuche.',
+  },
+  lamentaciones: {
+    trata: 'Cinco poemas de duelo por la destrucción de Jerusalén, con una luz de esperanza en el centro.',
+    encontraras: [
+      { texto: 'La ciudad queda sola', cita: 'cap. 1' },
+      { texto: 'El dolor sin disimulo', cita: 'cap. 2' },
+      { texto: 'La esperanza: las misericordias de Dios son «nuevas cada mañana»', cita: 'cap. 3' },
+      { texto: 'Los efectos del asedio', cita: 'cap. 4' },
+      { texto: 'Una oración para que Dios restaure', cita: 'cap. 5' },
+    ],
+    paraQue: 'Para darte permiso de llorar una pérdida delante de Dios.',
+  },
+  ezequiel: {
+    trata: 'Un profeta entre los desterrados, con visiones y gestos llamativos, que anuncia que Dios puede dar vida nueva.',
+    encontraras: [
+      { texto: 'Una visión impresionante y su llamado', cita: 'cap. 1-3' },
+      { texto: 'Mensajes actuados como señales', cita: 'cap. 4-5' },
+      { texto: 'La gloria de Dios se aleja del templo', cita: 'cap. 8-11' },
+      { texto: 'Dios como el pastor que busca a sus ovejas', cita: 'cap. 34' },
+      { texto: 'La promesa de un corazón nuevo', cita: 'cap. 36' },
+      { texto: 'El valle de los huesos secos', cita: 'cap. 37' },
+      { texto: 'La visión de un nuevo templo', cita: 'cap. 40-48' },
+    ],
+    paraQue: 'Para cuando algo parece muerto y necesitas pensar que puede volver a vivir.',
+  },
+  daniel: {
+    trata: 'Jóvenes que mantienen su fe viviendo en un imperio extranjero, seguidos de visiones sobre los reinos del mundo.',
+    encontraras: [
+      { texto: 'Daniel y sus amigos en Babilonia', cita: 'cap. 1' },
+      { texto: 'El sueño del rey sobre una gran estatua', cita: 'cap. 2' },
+      { texto: 'El horno de fuego', cita: 'cap. 3' },
+      { texto: 'La caída del orgullo de un rey', cita: 'cap. 4' },
+      { texto: 'La escritura en la pared', cita: 'cap. 5' },
+      { texto: 'El foso de los leones', cita: 'cap. 6' },
+      { texto: 'Visiones sobre el futuro', cita: 'cap. 7-12' },
+    ],
+    paraQue: 'Para animarte a ser fiel cuando tu entorno piensa distinto.',
+  },
 };

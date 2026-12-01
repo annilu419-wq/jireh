@@ -465,3 +465,30 @@ App de devocional diario y lectura bíblica cronológica para hispanohablantes (
 - ✅ Lista de espera publicada y probada en producción (commit 31348ad): tabla `lista_espera` creada en Supabase, envío real verificado, fila de prueba borrada (tabla vacía). Enlace para bios: `https://jirehbiblia.com/lista-de-espera?o=instagram` (y `?o=tiktok`). Pendiente confirmar que la dueña ya lo puso en la bio de Instagram.
 - Contenido listo en `docs/contenido/marca/` (sin subir a git): carrusel "5 razones" (7 PNG 1080×1350), video 1 solo-texto (6 escenas 1080×1920), `prompts-flow-video1.txt` (5 prompts para Google Flow/Veo). La dueña generó imágenes de la protagonista en Flow (Nano Banana); falta pasarlas a video (modo Video / frames-to-video). Decisiones: sin cara de la dueña, música solo de bibliotecas de CapCut/TikTok, marcar "hecho con IA", NO automatizar publicación aún (programar desde Instagram/TikTok web).
 - Siguiente: publicar carrusel + primer video; lote de la semana 1; decidir fecha y precio de lanzamiento; evaluar envío de correos a la lista con Resend cuando se acerque la fecha.
+
+## 🔧 CHECKPOINT (2026-11-18, tarde) — Redes: perfil configurado y primer contenido subido
+- Instagram: enlace de lista de espera puesto en "Enlaces" (`?o=instagram`), bio con "Síguenos y entra a la lista de espera 👇". La dueña reporta "ya lo subí" (carrusel y/o bio; por confirmar cuál).
+- Lista de espera: botones "Seguir en Instagram/TikTok" publicados; fix del mensaje del enlace de acceso (`/entrar`) y `next` seguro en `/auth/callback` subidos (commit e3e2021). Portada del carrusel con "Síguenos y desliza".
+- Pendiente: confirmar publicación del carrusel en IG y TikTok; subir carrusel a TikTok (modo fotos); video con la protagonista (Flow: imagen → video); decidir fecha y precio de lanzamiento; probar la lista de espera con un correo real.
+
+## 🔧 CHECKPOINT (2026-11-18, noche) — Primer carrusel PUBLICADO en Instagram
+- ✅ Instagram `@jirehbibliaapp`: carrusel "5 razones por las que dejas la Biblia a los 4 días" publicado (7 imágenes, 4:5, descripción + 5 hashtags). Perfil verificado: 1 publicación, enlace de la lista de espera visible en la bio (`?o=instagram`).
+- Pendiente: publicar el mismo carrusel en TikTok (modo fotos, desde el celular; título "5 razones por las que dejas la Biblia a los 4 días"); responder comentarios; siguiente pieza (video con la protagonista o el video solo-texto); fecha y precio de lanzamiento.
+- Nota técnica: Instagram bloquea subir archivos automáticamente desde el panel del navegador; la subida de imágenes la hace la dueña (arrastrar desde el Explorador). Dejé un mini-servidor local temporal (puerto 3199, solo sirve las 7 imágenes del carrusel en 127.0.0.1) que se apaga al reiniciar el equipo.
+- (2026-11-18) ✅ La dueña reporta el carrusel "5 razones" publicado en Instagram Y TikTok (TikTok sin verificar desde aquí: no hay sesión). Siguiente: responder comentarios, programar la semana 1 (ver `semana-1-redes.md` ajustado a "sin cara"), video con protagonista (Flow), decidir fecha y precio de lanzamiento.
+
+## 🔧 CHECKPOINT (2026-11-23) — Primer video publicado en TikTok
+- ✅ Video "la mujer que no entiende la Biblia" (5 clips de Google Flow + 2 escenas de cierre, montado en CapCut) publicado en TikTok `@jirehbibliaapp` con etiqueta de contenido generado por IA. Pendiente: publicarlo como Reel en Instagram (con etiqueta de IA) y confirmar si el 2º carrusel ("Por dónde empezar a leer la Biblia", `docs/contenido/marca/carrusel-empezar-*.png`) ya salió.
+- TikTok sin enlace en bio: cambiar a cuenta de empresa exige dirección pública; se descartó. Bio de TikTok = "Link en Instagram: @jirehbibliaapp" hasta tener seguidores para el enlace.
+- Pendiente de la dueña: fecha y precio de lanzamiento.
+
+## 🔧 CHECKPOINT (2026-12-01) — Video publicado también como Reel en Instagram
+- ✅ Reel publicado en Instagram `@jirehbibliaapp` (reporte de la dueña; la etiqueta oficial de IA sin confirmar, el texto incluye "Video creado con IA" / #creadoconIA).
+- Publicado hasta hoy: carrusel "5 razones" (IG + TikTok), video "la mujer que no entiende la Biblia" (TikTok + Reel IG).
+- Siguiente: carrusel 2 "Por dónde empezar a leer la Biblia" (listo en `docs/contenido/marca/carrusel-empezar-*.png`, sin confirmar publicación); revisar resultados (vistas, seguidores, correos en `lista_espera`); decidir fecha y precio de lanzamiento.
+- (2026-12-01) ✅ Listos 3 carruseles nuevos (`carrusel-5-partes-*`, `carrusel-sin-culpa-*`, `carrusel-genesis-*`; generador `docs/contenido/marca/gen-carruseles.js`) + `docs/contenido/calendario-diciembre.md` (fechas y descripciones IG/TikTok, 1-10 dic). La dueña observa más acogida en imágenes que en video → plan 2 carruseles + 1 video por semana, comparar en 3-4 semanas. Sin subir a GitHub aún.
+- (2026-12-01) Investigación 73 libros: en ebible.org, `spabll` ("Santa Biblia libre Latinoamericano") y `spablm` traen deuterocanónicos y figuran como dominio público (etiqueta de ebible; sin texto de licencia). Ambas son BORRADOR "en revisión"; spabll no nombra traductor ni método/texto fuente; capítulos deuterocanónicos no revisados; traen libros extra no católicos. Torres Amat/Scío/Straubinger/RV1569: sin texto digital completo verificado. Recomendación: lanzar con 66 (RV1909) + aviso claro; reevaluar tras la lista de espera. PENDIENTE decisión de la dueña.
+
+## 🔧 CHECKPOINT (2026-12-01) — Ficha "En este libro encontrarás" (grupo 1 de 66)
+- Construida: `lib/fichas-libro.ts` (8 libros guiados: Génesis, Salmos, Proverbios, Mateo, Marcos, Lucas, Juan, Hechos) + `components/app/FichaLibroCard.tsx` (3 puntos visibles, "Ver los N puntos", "Para qué leerlo") integrada en `app/app/biblia/[slug]/page.tsx`. Verificado: tsc ✓ · 375px ✓ cerrada y desplegada (página temporal ya borrada; pantalla secundaria sin revisor). Falta: revisión de textos por la dueña, subir con GitHub Desktop, grupos siguientes (58 libros).
+- Idea de la dueña: imágenes en los carruseles. Muestra con ilustración propia de la app: `docs/contenido/marca/muestra-portada-imagen.png` (espera su OK para aplicarlo a los carruseles pendientes).

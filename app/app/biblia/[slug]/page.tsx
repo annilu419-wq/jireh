@@ -13,6 +13,8 @@ import { ArrowLeft, Compass } from 'lucide-react';
 import { AppShell, TopBar } from '@/components/app/ui';
 import { EscenaContexto } from '@/components/app/EscenasContexto';
 import { getLibro, sobreLibro } from '@/lib/biblia';
+import { FICHAS_LIBRO } from '@/lib/fichas-libro';
+import { FichaLibroCard } from '@/components/app/FichaLibroCard';
 import { RACHA_ACTUAL } from '@/lib/contenido';
 
 const MotionLink = motion.create(Link);
@@ -26,6 +28,7 @@ export default function LibroPage({ params }: { params: Promise<{ slug: string }
 
   const testamento = libro.testamento === 'AT' ? 'Antiguo Testamento' : 'Nuevo Testamento';
   const caps = Array.from({ length: libro.capitulos }, (_, i) => i + 1);
+  const ficha = FICHAS_LIBRO[libro.slug];
 
   return (
     <AppShell>
@@ -64,8 +67,14 @@ export default function LibroPage({ params }: { params: Promise<{ slug: string }
         <p className="mt-1 text-xs font-semibold uppercase tracking-[0.08em] text-[var(--text-tertiary)]">
           {testamento} · {libro.division}
         </p>
-        <p className="mt-2.5 text-[15px] leading-relaxed text-[var(--text-secondary)]">{sobreLibro(libro)}</p>
+        <p className="mt-2.5 text-[15px] leading-relaxed text-[var(--text-secondary)]">{ficha?.trata ?? sobreLibro(libro)}</p>
       </div>
+
+      {ficha && (
+        <div className="mt-4 px-4">
+          <FichaLibroCard ficha={ficha} />
+        </div>
+      )}
 
       <div className="mt-5 flex flex-1 flex-col px-4 pb-4">
         <p className="text-xs font-bold uppercase tracking-[0.1em] text-[var(--text-tertiary)]">Capítulos</p>

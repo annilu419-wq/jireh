@@ -507,3 +507,9 @@ App de devocional diario y lectura bíblica cronológica para hispanohablantes (
 - Revisar antes del lanzamiento (claims, 61): la portada dice "Sin tarjeta para empezar" pero la prueba anual de Hotmart pide tarjeta.
 - (2026-12-01) ✅ La dueña ya pudo entrar desde el celular (commit 31fcf71). Sigue recomendado antes del lanzamiento: acceso por código de 6 números y activar `www`. Siguiente: fichas de profetas menores (quedan 34 libros).
 - (2026-12-01) Fichas grupo 6 (12 profetas menores) → 44 de 66 (Antiguo Testamento COMPLETO: 39/39; Nuevo Testamento 5/27). Citas cotejadas; tsc ✓. Sin subir. Faltan: cartas + Apocalipsis (22).
+
+## 🔧 CHECKPOINT (2026-12-01) — Fichas de libro completas (66 de 66)
+- Fase: pre-lanzamiento, redes activas. `lib/fichas-libro.ts` tiene los 66 libros (44 ya en GitHub; falta subir las 22 de cartas y Apocalipsis). Pantalla: `app/app/biblia/[slug]` con `FichaLibroCard`.
+- Citas textuales cotejadas con RV1909 en `public/biblia`; interpretaciones disputadas (Apocalipsis, fe y obras) sin tomar partido. tsc ✓.
+- Decisión: lanzar con 66 libros (RV1909) y avisarlo en la página de venta (frase pendiente de OK).
+- Siguiente: que ella suba con GitHub Desktop y revise textos en la app; luego carruseles de diciembre.

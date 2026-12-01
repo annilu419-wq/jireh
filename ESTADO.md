@@ -505,3 +505,5 @@ App de devocional diario y lectura bíblica cronológica para hispanohablantes (
 - Bug real: "Continuar con Google" abría un error 400 en crudo de Supabase (proveedor no activado). Quitado de `app/entrar/page.tsx` (tsc ✓ · 375px ✓ · sin errores de consola). Sin subir.
 - Sin confirmar la causa exacta del fallo de ella (enlace mágico en celular / navegador interno de Gmail). Propuesta pendiente de su OK: acceso con código de 6 números (verifyOtp + plantilla de correo en Supabase).
 - Revisar antes del lanzamiento (claims, 61): la portada dice "Sin tarjeta para empezar" pero la prueba anual de Hotmart pide tarjeta.
+- (2026-12-01) ✅ La dueña ya pudo entrar desde el celular (commit 31fcf71). Sigue recomendado antes del lanzamiento: acceso por código de 6 números y activar `www`. Siguiente: fichas de profetas menores (quedan 34 libros).
+- (2026-12-01) Fichas grupo 6 (12 profetas menores) → 44 de 66 (Antiguo Testamento COMPLETO: 39/39; Nuevo Testamento 5/27). Citas cotejadas; tsc ✓. Sin subir. Faltan: cartas + Apocalipsis (22).

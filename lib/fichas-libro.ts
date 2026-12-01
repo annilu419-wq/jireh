@@ -431,4 +431,132 @@ export const FICHAS_LIBRO: Record<string, FichaLibro> = {
     ],
     paraQue: 'Para animarte a ser fiel cuando tu entorno piensa distinto.',
   },
+
+  // ── grupo 6: profetas menores (Abdías tiene un solo capítulo: se citan versículos) ──
+  oseas: {
+    trata: 'El dolor de un matrimonio herido como imagen del amor de Dios por un pueblo infiel.',
+    encontraras: [
+      { texto: 'La familia de Oseas como señal', cita: 'cap. 1-3' },
+      { texto: 'Las faltas del pueblo', cita: 'cap. 4-5' },
+      { texto: '«Misericordia quise, y no sacrificio»', cita: 'cap. 6' },
+      { texto: 'Las consecuencias de alejarse', cita: 'cap. 7-10' },
+      { texto: 'El amor de Dios, como el de un padre por su hijo', cita: 'cap. 11' },
+      { texto: 'La invitación a volver', cita: 'cap. 14' },
+    ],
+    paraQue: 'Para quien siente que se alejó demasiado como para regresar.',
+  },
+  joel: {
+    trata: 'Una plaga arrasa la tierra y el profeta llama a volver a Dios, con una promesa para todos.',
+    encontraras: [
+      { texto: 'La plaga de langostas', cita: 'cap. 1' },
+      { texto: 'Una vuelta sincera: «lacerad vuestro corazón, y no vuestros vestidos»', cita: 'cap. 2' },
+      { texto: 'La promesa del Espíritu para jóvenes y ancianos', cita: 'cap. 2' },
+      { texto: 'Justicia sobre las naciones y esperanza', cita: 'cap. 3' },
+    ],
+    paraQue: 'Para empezar de nuevo desde adentro, no solo en apariencia.',
+  },
+  amos: {
+    trata: 'Un pastor y agricultor denuncia a quienes viven cómodos mientras maltratan a los pobres.',
+    encontraras: [
+      { texto: 'Mensajes a las naciones y también al propio pueblo', cita: 'cap. 1-2' },
+      { texto: 'La denuncia contra la injusticia y el lujo', cita: 'cap. 3-6' },
+      { texto: 'La justicia que Dios quiere ver correr como las aguas', cita: 'cap. 5' },
+      { texto: 'Visiones, y el intento de callar a Amós', cita: 'cap. 7-8' },
+      { texto: 'Una promesa de restauración', cita: 'cap. 9' },
+    ],
+    paraQue: 'Para preguntarte cómo se nota tu fe en el trato a los demás.',
+  },
+  abdias: {
+    trata: 'El libro más corto del Antiguo Testamento: un mensaje contra la nación de Edom, que se aprovechó de la desgracia de un pueblo hermano.',
+    encontraras: [
+      { texto: 'El orgullo de Edom', cita: 'v. 1-9' },
+      { texto: 'Su indiferencia y su daño cuando Jerusalén sufría', cita: 'v. 10-14' },
+      { texto: 'Cada quien recibe según lo que hizo', cita: 'v. 15-18' },
+      { texto: 'Esperanza para el pueblo', cita: 'v. 19-21' },
+    ],
+    paraQue: 'Para pensar en cómo reaccionas cuando a otro le va mal.',
+  },
+  jonas: {
+    trata: 'Un profeta huye de su misión porque no quiere que Dios perdone a sus enemigos.',
+    encontraras: [
+      { texto: 'Jonás huye en un barco', cita: 'cap. 1' },
+      { texto: 'La tormenta y el gran pez', cita: 'cap. 1' },
+      { texto: 'La oración desde el pez', cita: 'cap. 2' },
+      { texto: 'La ciudad de Nínive cambia', cita: 'cap. 3' },
+      { texto: 'El enojo de Jonás y una planta que le enseña compasión', cita: 'cap. 4' },
+    ],
+    paraQue: 'Para descubrir que la compasión de Dios es más grande que nuestras preferencias.',
+  },
+  miqueas: {
+    trata: 'Denuncia del abuso de los poderosos y anuncio de paz y perdón.',
+    encontraras: [
+      { texto: 'Contra los líderes que abusan', cita: 'cap. 1-3' },
+      { texto: 'Un futuro de paz, con espadas convertidas en herramientas', cita: 'cap. 4' },
+      { texto: 'El anuncio de un gobernante que saldrá de Belén', cita: 'cap. 5' },
+      { texto: 'Lo que Dios pide: justicia, misericordia y humildad', cita: 'cap. 6' },
+      { texto: 'Un Dios que perdona', cita: 'cap. 7' },
+    ],
+    paraQue: 'Para recordar en pocas palabras qué es lo que Dios te pide.',
+  },
+  nahum: {
+    trata: 'El anuncio de la caída de Nínive, capital de un imperio violento, como consuelo para quienes sufrían bajo él.',
+    encontraras: [
+      { texto: 'Dios, justo y también refugio en el día difícil', cita: 'cap. 1' },
+      { texto: 'La caída de la ciudad', cita: 'cap. 2' },
+      { texto: 'Las razones de su caída', cita: 'cap. 3' },
+    ],
+    paraQue: 'Para confiar en que la violencia no tiene la última palabra.',
+  },
+  habacuc: {
+    trata: 'Un profeta le hace preguntas directas a Dios sobre la injusticia y termina confiando.',
+    encontraras: [
+      { texto: '¿Hasta cuándo? Las preguntas de Habacuc', cita: 'cap. 1' },
+      { texto: 'La respuesta: «el justo en su fe vivirá»', cita: 'cap. 2' },
+      { texto: 'Advertencias contra quienes oprimen', cita: 'cap. 2' },
+      { texto: 'Una oración de confianza aunque falte todo', cita: 'cap. 3' },
+    ],
+    paraQue: 'Para cuando no entiendes lo que pasa y quieres decírselo a Dios.',
+  },
+  sofonias: {
+    trata: 'Una advertencia seria que termina con una imagen de alegría y restauración.',
+    encontraras: [
+      { texto: 'El anuncio del día del Señor', cita: 'cap. 1' },
+      { texto: 'La invitación a buscar a Dios con humildad', cita: 'cap. 2' },
+      { texto: 'Mensajes a otras naciones', cita: 'cap. 2' },
+      { texto: 'Un Dios que se alegra por su pueblo', cita: 'cap. 3' },
+    ],
+    paraQue: 'Para ver que detrás de la corrección hay un deseo de restaurar.',
+  },
+  hageo: {
+    trata: 'Un mensaje breve que anima al pueblo, de regreso en su tierra, a retomar la construcción del templo.',
+    encontraras: [
+      { texto: '«Pensad bien sobre vuestros caminos»: revisar las prioridades', cita: 'cap. 1' },
+      { texto: 'El pueblo responde y vuelve a la obra', cita: 'cap. 1' },
+      { texto: 'Ánimo para quienes se sentían desalentados', cita: 'cap. 2' },
+      { texto: 'Una promesa para Zorobabel, su gobernador', cita: 'cap. 2' },
+    ],
+    paraQue: 'Para volver a poner en primer lugar lo que dejaste a medias.',
+  },
+  zacarias: {
+    trata: 'Visiones y promesas que animan a reconstruir y miran hacia un rey que vendrá.',
+    encontraras: [
+      { texto: 'Una serie de visiones', cita: 'cap. 1-6' },
+      { texto: '«No con ejército, ni con fuerza, sino con mi espíritu»', cita: 'cap. 4' },
+      { texto: 'Justicia y compasión antes que apariencias', cita: 'cap. 7-8' },
+      { texto: 'Un rey humilde que llega sobre un asno', cita: 'cap. 9' },
+      { texto: 'Anuncios sobre el futuro', cita: 'cap. 10-14' },
+    ],
+    paraQue: 'Para cuando una tarea parece más grande que tus fuerzas.',
+  },
+  malaquias: {
+    trata: 'El último libro del Antiguo Testamento: un diálogo con un pueblo desanimado que cumple a medias.',
+    encontraras: [
+      { texto: 'El pueblo duda del amor de Dios', cita: 'cap. 1' },
+      { texto: 'Un reclamo a los sacerdotes', cita: 'cap. 1-2' },
+      { texto: 'La fidelidad en el matrimonio', cita: 'cap. 2' },
+      { texto: 'La generosidad y los diezmos', cita: 'cap. 3' },
+      { texto: 'El anuncio de Elías antes del día del Señor', cita: 'cap. 4' },
+    ],
+    paraQue: 'Para revisar si tu fe se volvió costumbre.',
+  },
 };
